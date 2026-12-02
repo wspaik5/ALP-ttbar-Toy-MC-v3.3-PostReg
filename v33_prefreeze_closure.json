@@ -1,0 +1,19 @@
+{
+ "g0": {
+  "passed": true,
+  "n_seeds": 50,
+  "seeds_ok": true,
+  "mismatches": []
+ },
+ "g1": {
+  "passed": true,
+  "n_seeds": 50,
+  "seeds_ok": true,
+  "mismatches": [],
+  "max_rel_deviation": 0.0,
+  "mean_r_ul0_T": 1.0374231355707202,
+  "n_reference_rows": 500
+ },
+ "runtime_s": 313.1,
+ "note": "Phase 1 only (arms T and I). No M or M0 output exists."
+}

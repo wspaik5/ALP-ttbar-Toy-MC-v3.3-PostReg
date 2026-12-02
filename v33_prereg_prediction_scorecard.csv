@@ -1,0 +1,12 @@
+ID,Tier,Description,Criterion,Status
+G0,Gate,Identity: v3.3 code path with true z == v3.2,"exact, all seeds, all x, all fields",PASS
+G1,Gate,Arm T reproduces archived v3.2 per-seed values,"all seeds, all x; rel. 1e-9; mean R_UL(0) = 1.0374",PASS
+P1,Core,Measured fit term degrades the full tag more than the truth-based one,mean[D_full^M(200) - D_full^T(200)] > 0.01,REFUTED
+P2,Core,"With the measured fit term, the full tag degrades faster than lambda_pos",mean[D_full^M(200) - D_pos(200)] > 0.01,REFUTED
+P3,Core,Full tag (measured fit term) still improves the toy UL proxy at x = 0,R_UL^M(0) > 1,REFUTED
+P4,Secondary,R_UL^M non-increasing in x,R_UL^M(x_k+1) <= R_UL^M(x_k) + 0.0005 for all steps,REFUTED
+P5,Secondary,Crossover at the strongest overlay,R_UL^M(400) < 1,REFUTED
+P6,Diagnostic,Removal sets remain distinct (M),overlap^M(200) < 10%,REFUTED
+P7,Diagnostic,Conversion fit-term median does not fall (M),mean[med^M(200) / med^M(0)] >= 0.90,REFUTED
+P8,Diagnostic,P2 without the ad hoc fit noise (M0),mean[D_full^M0(200) - D_pos(200)] > 0.01,REFUTED
+OVERALL,,Overall verdict (Section 5.3),,NOT SUPPORTED

@@ -1,0 +1,7 @@
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+seed i = 50, x = 0; columns: grid, arm, t_full, B_full, S_full, ul_full
+registered T   25.0    0.000   14064.33 2.1331e-04
+registered M   25.0    5.667   11879.33 4.0078e-04
+extended   T   25.0    0.000   14064.33 2.1331e-04
+extended   M     30    0.000   13996.33 2.1434e-04

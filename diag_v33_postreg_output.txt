@@ -1,0 +1,9 @@
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+seed i = 50; columns: x, input, conv median dchi2, conv n(lambda>=25), sig median dchi2, sig n(lambda>=25), n_conv, n_sig
+   0 true        4.986     529       993   42193   59284   44445
+   0 measured    5.308     890       993   42172   59284   44445
+  25 true        4.491     342       858   42053   59284   44445
+  25 measured    4.808     630       859   42046   59284   44445
+  50 true        4.109     247       757   41927   59284   44445
+  50 measured    4.447     455       758   41921   59284   44445

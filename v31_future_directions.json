@@ -1,0 +1,162 @@
+[
+[
+"7.1 Trim-Fraction Optimisation (k &lt; 1%)",
+"H2"
+],
+[
+"The v3.1 finding that λ<sub>pos</sub>-only trimming retains comparable sensitivity (A3) suggests that the trim fraction may be further reducible. A systematic scan over k ∈ {0.1%, 0.2%, 0.5%, 0.75%, 1.0%} could identify the minimum trim fraction that maintains effective background mitigation under both λ<sub>pos</sub>-only and full-λ trimming. The λ<sub>pos</sub> channel's near-disjoint removal set (A4) implies that the two methods may respond differently to k reduction.",
+"Body"
+],
+[
+"7.2 Signal-Side λ Regularisation",
+"H2"
+],
+[
+"Although v2.9 found zero floor-applied vertices among the removed conversion-background population, the same p<sub>conv</sub> floor mechanism may still affect signal vertices. Regularising p<sub>conv</sub> for signal vertices — imposing a physical minimum above P<sub>FLOOR</sub> — could reduce extreme signal-vertex λ tail inflation. Since v2.7 found that signal-vertex randomness contributes only 0.19% of Tag variance, the effect may be small, but a dedicated test would clarify the scope of any regularisation.",
+"Body"
+],
+[
+"7.3 Extension to Other Configurations and Mass Grid",
+"H2"
+],
+[
+"The current study uses configuration E3 (f = 0.25) at m<sub>a</sub> = 17 MeV. While v3.1 Investigation B explored the f-scan {0.10, 0.25, 0.50, 1.00}, a broader mass grid (5–500 MeV) would map the transition point between 'trimming helps' and 'trimming is inert', as suggested by the v2.8 finding that trimming is concentrated at low mass. The B4 non-monotonic f-scan finding motivates a finer f grid to locate the precise peak of the C2 correlation.",
+"Body"
+],
+[
+"7.4 Alternative Discriminator Architectures",
+"H2"
+],
+[
+"The v3.1 finding that λ<sub>pos</sub> and full λ identify near-disjoint removal sets (A4, overlap ~3.6%) with comparable sensitivity (A3, degradation ~3.7%) suggests a combined discriminator: retaining vertices removed by <i>either</i> channel could improve total background mitigation. Additionally, the anti-correlation between |λ<sub>pos</sub>| and Δχ<super>2</super><sub>z</sub> (A5, ρ = -0.6552) implies that a 2D cut in the (|λ<sub>pos</sub>|, Δχ<super>2</super><sub>3D</sub>/2) plane could outperform either 1D projection.",
+"Body"
+],
+[
+"7.5 Realistic Validation Programme",
+"H2"
+],
+[
+"The phased validation programme — from event-generator validation (MadGraph5 + Pythia8) through fast detector simulation (Delphes) to detailed Geant4-based studies — remains a longer-term goal. The v3.1 confirmation that λ<sub>pos</sub> alone is effective simplifies the validation target: testing position-likelihood trimming requires only accurate material maps and vertex positions, without needing detailed vertex-fit quality modelling.",
+"Body"
+],
+[
+"7.6 Partial-Correlation Extensions",
+"H2"
+],
+[
+"The B1 finding (ρ<sub>partial</sub> = -0.2167) motivates extending the partial-correlation analysis to control for additional variables: band index, sensor/gap type, and η position. A multivariate analysis using ridge regression or Gaussian process regression could fully decompose the removal-rate variance into geometric, material, and kinematic contributions.",
+"Body"
+],
+[
+"7.7 LHCb VELO as Experimental Test Case",
+"H2"
+],
+[
+"The current LHC Long Shutdown 3 (LS3) and HL-LHC upgrade period may present a timely opportunity for experimental validation. Among existing LHC experiments, LHCb's forward disk-based vertex locator (VELO) is a comparable forward detector that could serve as a test case: its upgraded pixel VELO for Run 3 and beyond provides displaced-vertex resolution in the forward region. The first step would be to confirm that at 17 MeV the detector can separate the two tracks from ALP → e<super>+</super>e<super>−</super> and reconstruct their displaced vertex with sufficient efficiency. If both the track-pair reconstruction and a common selection rule are validated, the method could be evaluated in an offline analysis. Forward auxiliary beamline detectors and fixed-target configurations (SPS/PS energies) could similarly target the 10–50 MeV range, with 17 MeV as the initial benchmark where the trimming benefit is strongest in this study.",
+"Body"
+],
+[
+"Two lines of LHCb precedent are directly relevant. First, the LHCb Collaboration has constructed a detailed 3-D material map of the VELO using secondary hadronic interactions from beam-gas collisions [E9]. That study validated the material-interaction classification procedure using photon conversions to μ<super>+</super>μ<super>−</super> pairs, computing a p-value for the material-interaction hypothesis at each reconstructed vertex. This demonstrates that LHCb already possesses the infrastructure for material-background classification — precisely the task that the p<sub>conv</sub>-based tag addresses in the toy MC.",
+"Body"
+],
+[
+"Second, a recent LHCb analysis [E8] performed the first search for resonances decaying to photon pairs in a purely neutral final state, using Run 2 data (2018) at 2.1 fb<super>−1</super>. That analysis employed the Run 2 trigger chain — a hardware trigger followed by two software stages (HLT1, HLT2) — together with LHCb's lower pile-up and forward geometry, to probe the 4.9–19.4 GeV mass range for ALP → γγ. This region of parameter space had remained unexplored between the BaBar and ATLAS constraints. While the γγ channel targets a different ALP coupling and a higher mass scale than the displaced e<super>+</super>e<super>−</super> signature considered here, the demonstrated capability of the LHCb trigger and reconstruction infrastructure for unconventional ALP topologies — requiring a dedicated trigger and selection strategy — suggests that a displaced-vertex search in the low-mass region could also benefit from the same detector strengths. The upgraded Run 3 detector, operational since 2022, replaces the hardware trigger with a fully software-based system, offering further flexibility and larger datasets.",
+"Body"
+],
+[
+"We emphasise that these are extrapolations from a toy-level study; any experimental application would require the validation programme outlined in §7.5, and the question of track-pair resolution at the relevant mass scale is one that the detailed simulation stages are designed to answer. This idea is recorded here to establish a timestamp for the concept within the preregistered study chain.",
+"Body"
+],
+[
+"7.8 HL-LHC Scenario: CMS Phase-2 Inner Tracker",
+"H2"
+],
+[
+"The High-Luminosity LHC (HL-LHC) is currently targeting Run 4 operations from June 2030. The CMS Phase-2 Inner Tracker (IT) is designed with 8 TFPX small disks and 4 TEPX large double-disks per side, extending η coverage to |η| ≤ 4.0 and achieving approximately 45% reduction in material budget relative to the current detector, targeting roughly 0.8 X<sub>0</sub> in the forward region. The pixel size shrinks to 100 × 25 μm<super>2</super>, and the instantaneous luminosity increase raises mean pile-up from approximately 25 to 200 interactions per crossing.",
+"Body"
+],
+[
+"As argued in §5.5, the position-only and full tags shared only 3.59% of their upper-tail removal sets (A4), and the position-only tag gave an upper-limit proxy only 3.74% higher at the optimised toy selection (A3). A5 found a negative correlation between |λ<sub>pos</sub>| and Δχ<super>2</super><sub>z</sub> in the toy sample. These observations motivate a direct test of pile-up robustness. A dedicated HL-LHC simulation scenario would test whether the λ<sub>pos</sub>-only trimming confirmed in v3.1 remains effective when Δχ<super>2</super><sub>3D</sub> noise increases substantially due to extreme pile-up. The 200-PU environment may degrade vertex-fit quality to the point where the Δχ<super>2</super><sub>3D</sub>/2 term becomes unreliable, while the position channel — anchored to the fixed detector geometry rather than to per-event reconstruction quality — could remain stable.",
+"Body"
+],
+[
+"Concretely, the simulation would modify the toy MC to: (i) use a TFPX/TEPX-like 12-disk geometry with reduced X/X<sub>0</sub> per layer; (ii) add a pile-up background model inflating Δχ<super>2</super><sub>3D</sub> distributions; and (iii) compare λ<sub>pos</sub>-only vs full-λ trimming as a function of pile-up multiplicity. The critical observable would be the <i>differential degradation rate</i>: if the full-λ sensitivity (A3 metric) degrades faster than the λ<sub>pos</sub>-only sensitivity as pile-up increases, this would support the hypothesis that the position-only approach is more robust under pile-up conditions. Such a finding could position λ<sub>pos</sub>-only trimming as the preferred approach for displaced-vertex searches at the HL-LHC, where pile-up mitigation is a central experimental challenge.",
+"Body"
+],
+[
+"A further testable hypothesis concerns computational cost. The λ<sub>pos</sub>-only tag omits the 3D vertex-fit covariance matrix and track-combination enumeration — the most expensive per-event operations — though it still requires a reconstructed vertex position z and uncertainty σ<sub>z</sub>. Whether this reduction translates into a practical CPU saving at the HLT level, and whether a two-stage strategy (λ<sub>pos</sub>-only pre-filter followed by full-λ refinement) could reduce the per-event cost of displaced-vertex trigger paths, would need to be benchmarked in a realistic trigger-timing study. The v3.1 toy results motivate this question but do not resolve it.",
+"Body"
+],
+[
+"7.9 FCC-ee Scenario: Ultra-Low Material Tracking",
+"H2"
+],
+[
+"The proposed Future Circular Collider in e<super>+</super>e<super>−</super> mode (FCC-ee) represents the opposite extreme from the HL-LHC: a clean collision environment with essentially zero pile-up and ultra-thin tracking layers. Detector concepts such as IDEA and ALLEGRO envision Monolithic Active Pixel Sensors (MAPS) with material budgets as low as approximately 0.3% X<sub>0</sub> per layer. A direct comparison with the v3.1 f-scan is not straightforward, since f is a scale coefficient applied to the toy geometry's existing band structure, while FCC-ee X/X<sub>0</sub> values are detector specifications for a different technology and layout.",
+"Body"
+],
+[
+"An FCC-ee simulation scenario would test a qualitatively different question: does material tagging become unnecessary when the detector material is reduced to the level where photon conversion probability is negligible? The v3.1 B2 finding (C2 positive even at f = 0.10, C2 = 0.7631) suggests that the material hierarchy effect persists at reduced budgets within the toy model, but FCC-ee-level material budgets (0.3% X<sub>0</sub> per layer) may cross a threshold where conversion backgrounds become negligible and the trimming procedure's benefit vanishes — the 'inert region entry point'. Identifying this threshold would establish the domain of applicability for material-aware trimming. The FCC-ee scenario would also feature spatial resolution approximately 3 μm, far beyond the current toy MC's assumptions, which could affect both the position-likelihood and vertex-fit components of the tag.",
+"Body"
+],
+[
+"7.10 Collider-Generation Benchmark Roadmap",
+"H2"
+],
+[
+"The investigations above, together with the LHCb VELO test case (§7.7), suggest a structured benchmark programme spanning three collider generations:",
+"Body"
+],
+[
+"<b>(i) LHCb Run 3 (current):</b> Validate the material-tagging concept with a real forward detector. The LHCb VELO's two retractable halves of 26 modules each, with spatial resolution in the 15–30 μm range (to be confirmed against published performance data) and existing material-map methodology [E9], provide the most accessible near-term test. A displaced-vertex search in the 10–50 MeV mass range could directly probe the λ-based trimming method; the vertex resolution achievable at 17 MeV would itself be a validation item for the toy simulation.",
+"Bullet"
+],
+[
+"<b>(ii) HL-LHC (post-LS3):</b> Test λ<sub>pos</sub> robustness under extreme pile-up. The CMS Phase-2 IT geometry with 200 PU would stress-test the position-only channel identified by v3.1 as independently sufficient. This could appear advantageous if the Δχ<super>2</super><sub>3D</sub>/2 channel degrades faster than the position channel under pile-up.",
+"Bullet"
+],
+[
+"<b>(iii) FCC-ee (long-term):</b> Map the 'inert region entry point' — the material budget below which trimming ceases to provide benefit. The ultra-clean environment and sub-percent X<sub>0</sub> per layer could define the boundary conditions for the material-tagging approach.",
+"Bullet"
+],
+[
+"This roadmap would systematically map the method's domain of applicability across the full spectrum of collider environments, from high-pile-up hadron colliders to ultra-clean lepton colliders. Each scenario tests a distinct aspect of the material tag's robustness and may prove informative for understanding the fundamental limits of position-based material discrimination.",
+"Body"
+],
+[
+"7.11 Detector-Geometry Module Extension",
+"H2"
+],
+[
+"The collider-generation benchmark roadmap (§7.10) calls for evaluating the material-tagging method across different detector geometries. A concrete first step toward this goal would be the development of a dedicated LHCb VELO geometry module for the toy MC framework. The current simulation encodes a CMS-like endcap geometry with 17 concentric annular bands (endcap_sim.py); a VELO geometry module (provisionally velo_sim.py) would instead encode the Run 3 upgraded pixel VELO's two retractable halves of 26 modules each, arranged along the beam axis. The earlier VELO material-map methodology documented in arXiv:1803.07466 [E9] provides a methodological precedent for extracting band positions z<sub>i</sub> and material coefficients from detector descriptions. For the toy MC extension, proposed input assumptions — not yet validated against Run 3 data — would include effective half-widths HW<sub>i</sub> ≈ 0.5–1.0 mm, material coefficients c<sub>i</sub> derived from assumed X/X<sub>0</sub> ≈ 0.008–0.012 per module, and spatial resolution σ<sub>z</sub> ≈ 15–30 μm appropriate for the forward kinematic region (η ∈ [2.0, 5.0]). These values are illustrative starting points for a future toy study and would require benchmarking against published detector performance data.",
+"Body"
+],
+[
+"The corresponding material-tagging module (provisionally mtag_velo.py) would retain the same log-likelihood ratio structure as the existing mtag_v24.py but construct the conversion probability density p<sub>conv</sub>(z, r) from the VELO's planar geometry. An optional refinement could incorporate the RF foil — the corrugated aluminium barrier separating the beam vacuum from the sensor modules (assumed X/X<sub>0</sub> ≈ 0.005–0.010 at beam-pipe radius r ≈ 5.1 mm; values to be confirmed) — as an additional quasi-continuous material surface in the transverse direction, introducing a 2D (z, r) position-likelihood term. This extension would directly test whether the λ<sub>pos</sub> sufficiency confirmed in v3.1 for a concentric-disk geometry transfers to a fundamentally different detector topology.",
+"Body"
+],
+[
+"Crucially, such an extension would preserve the existing frozen modules: endcap_sim.py and mtag_v24.py remain unchanged (MD5-verified), and the new geometry modules would be added as separate components sharing an identical input–output interface. The evaluation pipeline (trimming at k = 1%, λ<sub>pos</sub> decomposition, upper-limit proxy calculation) could then be applied to both geometries within a single pre-registration (provisionally v4.0), enabling a direct comparison of background-removal patterns between concentric-disk and planar-module detector layouts. A phased implementation — beginning with a 1D z-axis prototype, followed by the full 2D (r, z) RF-foil extension — would minimise code changes while systematically probing the geometry dependence of material-aware trimming.",
+"Body"
+],
+[
+"7.12 Practical and Economic Implications",
+"H2"
+],
+[
+"If the λ<sub>pos</sub>-only approach is validated in full detector simulation, it could offer tangible benefits for the design and operation of future collider experiments. Background discrimination that relies solely on vertex-to-material proximity rather than on full 3D vertex fitting would reduce the computational cost per event — a consideration that becomes critical at HL-LHC pile-up levels, where vertex reconstruction is a major bottleneck in both online trigger and offline analysis pipelines.",
+"Body"
+],
+[
+"A position-only tag that remains effective under degraded fit quality could also relax the stringent requirements on tracking-detector spatial resolution and alignment precision currently needed to maintain vertex-fit performance. This may allow more cost-effective detector configurations without sacrificing physics reach — a prospect especially relevant for the large-area silicon trackers envisioned for HL-LHC Phase-2 upgrades, FCC-ee, and CEPC, where sensor cost and integration complexity are primary engineering constraints.",
+"Body"
+],
+[
+"Third, the sufficiency of geometric information alone suggests that material-aware trimming could in principle be implemented as a fast, early-stage filter in hardware-level triggers (L1/HLT), where the computational budget for full vertex fitting is severely limited. At HL-LHC luminosities the trigger must reduce event rates by several orders of magnitude while retaining sensitivity to displaced signatures; a position-only discriminant that bypasses the vertex-fitting step could appear advantageous for this purpose, though any such implementation would require validation with realistic trigger-latency and bandwidth constraints.",
+"Body"
+],
+[
+"These considerations remain speculative at the toy-MC level. The economic and operational benefits would need to be quantified through the full validation programme outlined in §7.5, including realistic pile-up overlay, detector-response simulation, and trigger-chain integration studies. Nevertheless, the v3.1 results provide a concrete, pre-registered motivation for pursuing these studies: the position channel's independent sufficiency is not an assumption but an empirically confirmed property of this toy geometry.",
+"Body"
+]
+]
